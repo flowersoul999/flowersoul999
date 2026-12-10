@@ -1,0 +1,40 @@
+name: 更新个人主页
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '20 0 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/profile.yml', 'scripts/update-posts.mjs']
+permissions:
+  contents: write
+concurrency:
+  group: profile-update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: 同步博客文章
+        run: node scripts/update-posts.mjs
+      - name: 生成贡献贪吃蛇
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: flowersoul999
+          outputs: |
+            assets/contributions.svg?color_snake=%239c87ba&color_dots=%23f0edf4,%23e2d6ee,%23c9b4df,%23ad91ca,%23866aac
+            assets/contributions-dark.svg?palette=github-dark&color_snake=%23d4b1e1
+      - name: 保存更新
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- README.md assets/contributions.svg assets/contributions-dark.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(profile): 更新博客文章与贡献轨迹"
+            git push
+          fi
