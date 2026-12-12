@@ -41,11 +41,8 @@
 ### 💌 最近寄出的几封信
 
 <!-- BLOG-POST-LIST:START -->
-- [改了两个文件，只想交一个：Git 工作笔记](<https://jojocode.cn/posts/%E5%B7%A5%E7%A8%8B%E5%AE%9E%E8%B7%B5/git-staging-at-work/>) · 2026-12-01
-- [静态站做 SPA 导航，坑都在生命周期里](<https://jojocode.cn/posts/%E5%B7%A5%E7%A8%8B%E5%AE%9E%E8%B7%B5/astro-swup-spa/>) · 2026-11-26
-- [表格组件的二次封装，为什么总是越封越难用](<https://jojocode.cn/posts/%E5%89%8D%E7%AB%AF%E7%AC%94%E8%AE%B0/vxe-table-encapsulation/>) · 2026-11-26
-- [写到第二十篇，博客才开始回本](<https://jojocode.cn/posts/%E9%9A%8F%E7%AC%94/blog-compounding/>) · 2026-11-26
-- [RAG 检索不准，多半不是模型的问题](<https://jojocode.cn/posts/ai%E4%B8%8E%E5%B7%A5%E5%85%B7/rag-retrieval/>) · 2026-11-26
+- [Git 到底怎么用？先把“最终版2”这个文件夹删了再说](<https://jojocode.cn/posts/%E5%B7%A5%E7%A8%8B%E5%AE%9E%E8%B7%B5/git-without-panic/>) · 2026-12-11
+- [Windows 右下角这块关不掉的浮窗，到底是谁的？](<https://jojocode.cn/posts/%E5%B7%A5%E7%A8%8B%E5%AE%9E%E8%B7%B5/windows-quick-settings-freeze/>) · 2026-12-11
 <!-- BLOG-POST-LIST:END -->
 
 [还有一些碎碎念，放在博客里 →](https://jojocode.cn/archive/)
